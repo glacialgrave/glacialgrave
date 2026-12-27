@@ -23,7 +23,7 @@
         
   <div align="center">
 
-[ata](https://illrotinthesnow.atabook.org)　　[straw](https://illrotinthesnow.straw.page)
+[ata](https://illrotinthesnow.atabook.org)　　[straw](https://glacialgrave.straw.page)
 </div>
 
 <br clear="left"/>
